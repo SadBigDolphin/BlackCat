@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "plugin": "Black Cat",
+  "version": "0.1.1",
+  "kind": "effect",
+  "parameters": [
+    {
+      "id": "distortion", "name": "Distortion", "type": "float",
+      "min": 0, "max": 1, "step": 0.001, "skew": 1, "default": 0.45,
+      "unit": "%", "description": "Turn up gain, low-end tightening and asymmetric saturation. Display is 100 times the value.",
+      "low": "Touch-sensitive overdrive", "high": "Fuzz-edged high gain"
+    },
+    {
+      "id": "filter", "name": "Filter", "type": "float",
+      "min": 0, "max": 1, "step": 0.001, "skew": 1, "default": 0.5,
+      "unit": "%", "description": "Turn clockwise to reduce treble after clipping. Display is 100 times the value.",
+      "low": "Bright", "high": "Dark"
+    },
+    {
+      "id": "volume", "name": "Volume", "type": "float",
+      "min": 0, "max": 1, "step": 0.001, "skew": 1, "default": 0.5,
+      "unit": "%", "description": "Set processed output level. Display is 100 times the value.",
+      "low": "Muted", "high": "Maximum output"
+    },
+    {
+      "id": "bypass", "name": "Bypass", "type": "bool",
+      "default": false, "description": "Pass the latency-aligned dry signal and put the cat to sleep."
+    },
+    {
+      "id": "oversampling", "name": "Oversampling", "type": "choice",
+      "choices": ["4x", "8x"], "default": 0,
+      "description": "Select the oversampling factor of the clipping stages."
+    }
+  ]
+}
